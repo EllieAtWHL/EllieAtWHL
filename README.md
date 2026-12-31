@@ -12,10 +12,16 @@
 <a href="https://www.boot.dev/certificates/69b16224-3ea7-41c0-9079-9d02c51d18ec"><img src="https://api.boot.dev/v1/static/certificate/69b16224-3ea7-41c0-9079-9d02c51d18ec" alt="Boot.dev Learn Linux certificate" width="49%"></a>
 
 # My Personal Projects
-- [My Website](https://ellieatwhl.co.uk)
-- [Spurs Women Fan Site](https://ellieatwhl.co.uk/spurs-women)
-- [Regicide](https://www.ellieatwhl.co.uk/regicide)
-- [Custom Fantasty Football Draft App](https://www.ellieatwhl.co.uk/salesforce/fantasy-football-draft)
+<table>
+  <tr>
+    <td width="500"><a href="https://ellieatwhl.co.uk">My Website</a></td>
+    <td width="500"><a href="https://ellieatwhl.co.uk/spurs-women">Spurs Women Fan Site</a></td>
+  </tr>
+  <tr>
+    <td width="500"><a href="https://www.ellieatwhl.co.uk/regicide">Regicide</a></td>
+    <td width="500"><a href="https://www.ellieatwhl.co.uk/salesforce/fantasy-football-draft">Custom Fantasy Football Draft App</a></td>
+  </tr>
+</table>
 
 # Social Media
 
