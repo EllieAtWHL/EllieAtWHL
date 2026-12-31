@@ -52,6 +52,9 @@
 
 # My Projects
 
+-boot.dev
+[![Boot.dev Introduction to Python Course certificate](https://api.boot.dev/v1/static/certificate/d3756c21-8f9b-4e69-a33f-9031bf3f9f3d)](https://www.boot.dev/certificates/d3756c21-8f9b-4e69-a33f-9031bf3f9f3d)
+
 - [NFL Fantasy Draft application built in Salesforce](https://github.com/EllieAtWHL/GoldenHelmetLeague)
 - [My Website](https://github.com/EllieAtWHL/myPortfolioWebsite)
 - [Flappy McFlapFace - a clone of Flappy Bird that was my first Unity project](https://github.com/EllieAtWHL/Flappy-McFlapFace)
